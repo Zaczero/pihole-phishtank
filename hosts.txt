@@ -1,7 +1,7 @@
 # Title: PhishTank Blocklist for Pi-hole
 #
-# Date: Fri Dec  4 04:07:39 UTC 2026
-# Number of unique domains: 10069
+# Date: Fri Dec  4 08:09:43 UTC 2026
+# Number of unique domains: 10073
 #
 # Maintainer: Kamil Monicz (Zaczero)
 # Project home page: https://github.com/Zaczero/pihole-phishtank
@@ -581,6 +581,7 @@ allegro.7846325.lat
 allegro.7890453.lat
 allegro.812378167348362.rest
 allegro.83287273428732.sbs
+allegro.84613.top
 allegro.8563421.lat
 allegro.8597432.top
 allegro.8987645.lat
@@ -690,11 +691,11 @@ allegro.oferta-9517.sbs
 allegro.oferta-lokalna592301.shop
 allegro.oferta-pl-74212.sbs
 allegro.oferta-prywatna435653.shop
+allegro.oferta00563985.icu
 allegro.oferta02391.shop
 allegro.oferta293484pl.click
 allegro.oferta368283.icu
 allegro.oferta672542.icu
-allegro.oferta77654.sbs
 allegro.oferta90382.click
 allegro.oferta9313.cfd
 allegro.oferta932193.lol
@@ -767,11 +768,11 @@ allegro.pl-oferta847583.sbs
 allegro.pl-oferta853654898.cfd
 allegro.pl-oferta896712.lol
 allegro.pl-oferta9845654.shop
-allegro.pl-ogloszenie122012.shop
 allegro.pl-ogloszenie7461284839571.sbs
 allegro.pl-ogloszezenie1248911.shop
 allegro.pl-ogloszezenie12489187.shop
 allegro.pl-ogloszezenie142987.shop
+allegro.pl-ogloszezenie1928041.shop
 allegro.pl-ogloszezenie91824.shop
 allegro.pl-ogloszezenle891241.shop
 allegro.pl-ogloszezenle978142.shop
@@ -922,6 +923,7 @@ allegrolokalnie.80931.top
 allegrolokalnie.83287273428732.sbs
 allegrolokalnie.836282.lol
 allegrolokalnie.8376521.top
+allegrolokalnie.84613.top
 allegrolokalnie.8563421.lat
 allegrolokalnie.856428.top
 allegrolokalnie.858151949.lat
@@ -982,7 +984,6 @@ allegrolokalnie.id-239snm322.cyou
 allegrolokalnie.id-289snm302s.click
 allegrolokalnie.id-38247ns4.click
 allegrolokalnie.id-bhjf6fh2kf.rest
-allegrolokalnie.id-hjjfk5as78jg.rest
 allegrolokalnie.id-rnfgj8ght6.rest
 allegrolokalnie.id-sn73m4s234.click
 allegrolokalnie.id-vjfh8fh2f.rest
@@ -1001,7 +1002,6 @@ allegrolokalnie.kup-aukcje9273.lol
 allegrolokalnie.kup-podukty793726.lol
 allegrolokalnie.letnie-okazj342553181.shop
 allegrolokalnie.letnie-okazj343653181.sbs
-allegrolokalnie.letnie-okazj3953305.cfd
 allegrolokalnie.letnie-okazje1321392.shop
 allegrolokalnie.letnie-okazje2371392.shop
 allegrolokalnie.letnie-okazje8741298561.cyou
@@ -1060,7 +1060,6 @@ allegrolokalnie.oferta-7281.sbs
 allegrolokalnie.oferta-7354.sbs
 allegrolokalnie.oferta-9511.sbs
 allegrolokalnie.oferta-9842.shop
-allegrolokalnie.oferta-lokalana864592523.shop
 allegrolokalnie.oferta-nr127837.sbs
 allegrolokalnie.oferta-pl-74212.sbs
 allegrolokalnie.oferta-pl65d213k896e34a33.top
@@ -1172,6 +1171,7 @@ allegrolokalnie.pl-hdwnd72nxiw92nr9xg3.shop
 allegrolokalnie.pl-httpsdigital738296.sbs
 allegrolokalnie.pl-id-offer-2983-742-5712.sbs
 allegrolokalnie.pl-id-offer-6983-742-5712.sbs
+allegrolokalnie.pl-konsola-playstation-5.cfd
 allegrolokalnie.pl-lokalnie92.shop
 allegrolokalnie.pl-of1cjalnie848284781.sbs
 allegrolokalnie.pl-oferta-7308-8038-8038-8397.sbs
@@ -1221,6 +1221,8 @@ allegrolokalnie.pl-oferta983795.lol
 allegrolokalnie.pl-oferta9845654.shop
 allegrolokalnie.pl-ogloszezenie124789.shop
 allegrolokalnie.pl-ogloszezenie12481982.shop
+allegrolokalnie.pl-ogloszezenie1248911.shop
+allegrolokalnie.pl-ogloszezenie142987.shop
 allegrolokalnie.pl-ogloszezenie1928041.shop
 allegrolokalnie.pl-ogloszezenie91824.shop
 allegrolokalnie.pl-ogloszezenle978142.shop
@@ -1327,7 +1329,6 @@ allegrolokalnie.z273oferta374zu378.click
 allegrolokalnie.zakupy-ioo24hc.top
 allegrolokalnie.zakupy24-h.sbs
 allegrolokalnie.zamow851532523.cfd
-allegrolokalnie.zcve37mdx09.rest
 allegroseafoodgrill.com
 allianceseksfr.firebaseapp.com
 allianceseksfr.web.app
@@ -1375,7 +1376,6 @@ amxxxxxxvxx.weebly.com
 amzaboprime003.pro
 anahuacmk.ukit.me
 anahuacuniitaire.weebly.com
-analysismanagement.com
 anbiz.com
 and.start.page
 andel-energi.blogspot.com
@@ -1504,6 +1504,12 @@ aquamarine-starlight-1564bd.netlify.app
 aqui-cancelar9.webcindario.com
 aqzmggdaprkdeiwqyrgpfipmosynnxicnbacr.blogspot.com
 ar24-sigma.vercel.app
+aramex.qa-track-au.com
+aramex.qe-track-au.com
+aramex.qi-track-au.com
+aramex.qr-track-au.com
+aramex.qt-track-au.com
+aramex.qy-track-au.com
 arbm1z.framer.website
 arcelormittal-7c364.firebaseapp.com
 arcelormittal-7c364.web.app
@@ -1615,7 +1621,6 @@ attic-eban.web.app
 attinc7362829.pory.app
 attjvdfjvdfvjsdfs.boxmode.io
 attmailerl2344.onepage.me
-attmailservice.boxmode.io
 attmailservice.w3spaces.com
 attmailservice899.boxmode.io
 attmessage-attyahoomail.weeblysite.com
@@ -1694,7 +1699,6 @@ authmail.edgeone.app
 autho-facebook-appp.weebly.com
 authorise-login-bl0ckchain.firebaseapp.com
 authorise-login-bl0ckchain.web.app
-authorizedfixednode.vercel.app
 authowaexchangemailserver.doyemev809.workers.dev
 authowaexchangeserver.authrevalidation.workers.dev
 authrecaptcha-metabusiness.com
@@ -1960,6 +1964,7 @@ bik1nc.webwave.dev
 bilightonline.com
 billing-status-check.firebaseapp.com
 billing-status-check.web.app
+bills-doc-nv02726.netlify.app
 billtobox-b4acc.firebaseapp.com
 billtobox-b4acc.web.app
 binancevcxq.firebaseapp.com
@@ -1998,6 +2003,7 @@ bluegatecapitalfr.web.app
 bmrqdvtq.web.app
 bmrrcjjjjwv.firebaseapp.com
 bmrrcjjjjwv.web.app
+bn-crpersonasvirtual.sysmtcr.com
 bncenlinea.vercel.app
 bnchncecat.firebaseapp.com
 bnchncecat.web.app
@@ -2113,7 +2119,6 @@ bradesco.atualizacaopjclientes.pro
 bradesco.atualizarnetempresa.app
 bradesco.atualize-acesso.click
 bradesco.beneficios-pj.com
-bradesco.biajuridicopj.click
 bradesco.biajuridicopj.digital
 bradesco.central-acessocorporativo.digital
 bradesco.centralsuporteatualizabr.digital
@@ -2133,7 +2138,6 @@ bradesco.juridicochat.click
 bradesco.juridicopjrapido.digital
 bradesco.liberacaoempresa.digital
 bradesco.liberacaoempresa.pro
-bradesco.liberacaoempresaweb.click
 bradesco.moduloempresarial.online
 bradesco.netclientepro.info
 bradesco.netempresasac.info
@@ -2596,6 +2600,7 @@ certimaliacre.web.app
 certisogn.firebaseapp.com
 certisogn.web.app
 cetma.it
+cf751874.tw1.ru
 cfkyb0.webwave.dev
 cg643154.tw1.ru
 cg6681.craftum.io
@@ -2850,7 +2855,6 @@ comporium-040-1084.square.site
 computedolloldfr.firebaseapp.com
 comxast.weebly.com
 con.signalstacktrend.live
-concave-learning-102651.framer.app
 conceptdurable.firebaseapp.com
 conceptdurable.web.app
 conctso2.firebaseapp.com
@@ -3273,7 +3277,6 @@ depotfr-8ae92.web.app
 derulimaplane.firebaseapp.com
 dervi-emprend-ec.webcindario.com
 derw-me.web.app
-desalfandegar-ctt.online
 descontosja.com
 desertramha-jp.com
 designhub-0e6.mvt.so
@@ -3736,6 +3739,7 @@ emailgrccedu.ukit.me
 emailld-att-mail.pory.app
 emaily3lm84n.firebaseapp.com
 emaily3lm84n.web.app
+emaiolproactov.typedream.app
 embedilekitcdn.flazio.site
 embfuouptjv.firebaseapp.com
 embfuouptjv.web.app
@@ -4124,6 +4128,7 @@ flomahensinflowrcho.web.app
 floranda-seydoux.systeme.io
 florejardin-01.iceiy.com
 floresprosperas00.hstn.me
+flower-fin-4579.typedream.app
 flowportalbrasil.vercel.app
 flowrodovias-pag.lovable.app
 fluffy-croquembouche-7a9e90.netlify.app
@@ -4265,7 +4270,6 @@ freefire-gules.vercel.app
 freefirebetaxkipasvip.vercel.app
 freefireoffers.vercel.app
 freeloginxfinity.weebly.com
-freemailonlineservice.weebly.com
 freemobile5.godaddysites.com
 freepixelworldgems.weebly.com
 freeshiipping.weebly.com
@@ -6137,6 +6141,8 @@ mmtttb33-opnn5.firebaseapp.com
 mmtttb33-opnn5.web.app
 mmurjtryu.weebly.com
 mn8xt8.webwave.dev
+mnbfgha.cfd
+mnbfghe.co
 mnmbk-6c118.firebaseapp.com
 mnmbk-6c118.web.app
 mnuhjj.weebly.com
@@ -6322,6 +6328,7 @@ my-trans00.web.app
 my.link.gallery
 myamarilomobileonline.weebly.com
 myamericanbtbg-accsecfast.weebly.com
+myarubawebmail.ew.r.appspot.com
 myattvmcenter.pory.app
 myattvoicemessage.pory.app
 mybarharbor-acc-sec.weebly.com
@@ -6857,7 +6864,6 @@ pagesbusiness-centerpolicy.pages.dev
 pagesp218.firebaseapp.com
 pagesp218.web.app
 paginas.site
-pago-de-multas-dgt.info
 pago-emcali.com.co
 pagoscuscatlan.firebaseapp.com
 pagoscuscatlan.web.app
@@ -8423,7 +8429,6 @@ ssupport-hcps-stf.weebly.com
 ssupport-sfusd-dl.weebly.com
 sswisspass.duckdns.org
 st2pi9.webwave.dev
-starkware-malicious-dapp.pages.dev
 start-live-io.created.app
 start-suite.square.site
 start.browser.lol
@@ -8786,7 +8791,6 @@ toddb007.myportfolio.com
 toeicreviewserfr.firebaseapp.com
 toeicreviewserfr.web.app
 toithatbaicmnrhuhu.start.page
-tokenimnet-cdn-gw-hk27.cfd
 tokens.1inch.eth.limo
 tola-guape.firebaseapp.com
 tola-guape.web.app
@@ -9616,6 +9620,7 @@ www.allegro-lokalnie.optimaleasy282.cfd
 www.allegro-lokalnie.pawcreek.sbs
 www.allegro-lokalnie.semipearl4379.cfd
 www.allegro-lokalnie.zoomarea.sbs
+www.allegro.crimson94u.cfd
 www.allegro.id53455.shop
 www.allegro.pl-ogloszenie3640514098.top
 www.allegro.pl-zakupy889100001.top
@@ -9697,6 +9702,7 @@ www.hptennis.com.au
 www.ifexcapital.com
 www.igfun.vercel.app
 www.iiyout.cn
+www.infocr.dev
 www.install-grays-documents.icu
 www.ionosesfacturas.rf.gd
 www.ipv6.pb3.duckdns.org
@@ -9768,7 +9774,6 @@ www.va.permata.bankslemansyariah.co.id
 www.veepee-fr.com
 www.verif-log.com
 www.verklu.com
-www.webinartocertificate.com
 www.wetrl-file18273892.viewf-sso827362.online
 www.xnsqbw.com
 www.xptspecielty.com
@@ -9840,7 +9845,6 @@ xfinitysupportnow.weebly.com
 xfinitywebmailw3r.weebly.com
 xfinitywebslogin.weebly.com
 xfinityyt.weebly.com
-xfiniymail.weeblysite.com
 xfiycomm.weebly.com
 xflnltycomcast.weebly.com
 xflnltyindex-foldersuiteapp.vercel.app
