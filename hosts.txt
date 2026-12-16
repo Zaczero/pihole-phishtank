@@ -1,7 +1,7 @@
 # Title: PhishTank Blocklist for Pi-hole
 #
-# Date: Wed Dec 16 08:11:34 UTC 2026
-# Number of unique domains: 9841
+# Date: Wed Dec 16 12:09:29 UTC 2026
+# Number of unique domains: 9831
 #
 # Maintainer: Kamil Monicz (Zaczero)
 # Project home page: https://github.com/Zaczero/pihole-phishtank
@@ -39,6 +39,7 @@
 128ddd4.pro
 12o-open-mx.weebly.com
 1342796343837374.6583349354412048645696401555924s2nnms90n.workers.dev
+172-233-219-52.ip.linodeusercontent.com
 1a43b6c2dbf3fcc8.tortade.net
 1efirsbtc98.weebly.com
 1f0rtfib300.weebly.com
@@ -542,7 +543,6 @@ allegro.57294.sbs
 allegro.58273.sbs
 allegro.58733.sbs
 allegro.6065745.lat
-allegro.6380423831130.cfd
 allegro.6879545.lol
 allegro.718942.top
 allegro.723467278234573.sbs
@@ -617,7 +617,6 @@ allegro.id-mkfghj3gf8.rest
 allegro.id-rbjh6ghf3j.rest
 allegro.id-vjfh8fh2f.rest
 allegro.id-wzyk21fx.cfd
-allegro.io29801-02.click
 allegro.iprow810201.skin
 allegro.iswis.sbs
 allegro.jesienne-okazj385389.cfd
@@ -637,6 +636,7 @@ allegro.lokalna-oferta789459.xyz
 allegro.lokalna-ofeta893724781.cfd
 allegro.lokalna0340-902.shop
 allegro.lokalne-oferty8423.sbs
+allegro.matrixpull.sbs
 allegro.micro-47.cfd
 allegro.mnmnn.sbs
 allegro.msar8239h45203.forum
@@ -667,6 +667,7 @@ allegro.oferta-3827.sbs
 allegro.oferta-4372.sbs
 allegro.oferta-4826.sbs
 allegro.oferta-4829.sbs
+allegro.oferta-9026.sbs
 allegro.oferta-9511.sbs
 allegro.oferta-lokalna592301.shop
 allegro.oferta-pl-74212.sbs
@@ -816,6 +817,7 @@ allegro.smar939201288.help
 allegro.smart-96382.cfd
 allegro.smart-97482.cfd
 allegro.smuk291005.buzz
+allegro.snappyfalcon454.sbs
 allegro.spo3878792.casa
 allegro.spom38299.casa
 allegro.spspsp.shop
@@ -879,7 +881,6 @@ allegrolokalnie.7846325.lat
 allegrolokalnie.78745.lat
 allegrolokalnie.7986545.lat
 allegrolokalnie.7xv19qhf7304bdk27j042bs.cfd
-allegrolokalnie.801736741.surf
 allegrolokalnie.80931.top
 allegrolokalnie.83287273428732.sbs
 allegrolokalnie.836282.lol
@@ -1052,7 +1053,6 @@ allegrolokalnie.ofetr324633.cfd
 allegrolokalnie.oglosz.click
 allegrolokalnie.ogloszenia24.sbs
 allegrolokalnie.ogloszeniesze8965432.click
-allegrolokalnie.ogoszenie-95176195.sbs
 allegrolokalnie.olx-of3rta532432.sbs
 allegrolokalnie.olx-of3rta5534253.sbs
 allegrolokalnie.olx-of3rta985723.sbs
@@ -1109,7 +1109,6 @@ allegrolokalnie.pl-987837259638235.lol
 allegrolokalnie.pl-auctionhelpdigital795682.sbs
 allegrolokalnie.pl-buyingdealing7946823.sbs
 allegrolokalnie.pl-buysafeink99378262.sbs
-allegrolokalnie.pl-domenatestowa8462288.top
 allegrolokalnie.pl-gvjc6.sbs
 allegrolokalnie.pl-hdwnd72nxiw92nr9xg3.shop
 allegrolokalnie.pl-httpdirectbuy79562883.sbs
@@ -1380,7 +1379,6 @@ app.chatpresentes.digital
 app.chatpresentes.life
 app.clientedigital.click
 app.clientepresent.click
-app.clienteprincipal.info
 app.clientes-pj.site
 app.clubpresenteprime.pro
 app.melhorcliente.app
@@ -1446,6 +1444,10 @@ aramex.qu-track-au.com
 aramex.qw-track-au.com
 aramex.qx-track-au.com
 aramex.qy-track-au.com
+aramex.track-qf.com
+aramex.track-qo.com
+aramex.track-qp.com
+aramex.track-qu.com
 aramex.track-qw.com
 aramex.w-tracking-au.com
 aramex.wd-track-au.com
@@ -1596,7 +1598,6 @@ atualizacao-net-empresas.online
 atualizacao-netempresas.info
 atualizacao-netempresasonline.digital
 atualizacaoempresarial.app
-atualizacaoempresarial.help
 atualizacaoempresarialnet.info
 atualizacaoempresarialpj.info
 atualizacaonetempresaspj.online
@@ -1677,7 +1678,6 @@ axa-cotizador-autos.web.app
 axczazac.blogspot.ca
 axeawykfrlofgc.firebaseapp.com
 axeawykfrlofgc.web.app
-axos-onlinebanking-eight.vercel.app
 axxmonretehygt.blogspot.com
 ayhe5u6s7tdyijyhrstdzbnyjeksrjet1rgtsryaethaetdf.teemill.com
 az027263.weebly.com
@@ -2200,7 +2200,6 @@ bsice5.webwave.dev
 bsiteonline01.w3spaces.com
 bsq091nn0.blasstinghidrolavados.com.co
 bt-109509.square.site
-bt-broadband-103237.weeblysite.com
 bt-cmp.link.cam
 bt-internet-mail-106245.weeblysite.com
 bt-tiarenetb.bolt.host
@@ -2711,7 +2710,6 @@ cloud-ed980.firebaseapp.com
 cloud-ed980.web.app
 cloudbeds-online.forum
 cloudbeds.team
-cloudbedsclub.com
 clouddbeds.com
 cloudmich-a7968.firebaseapp.com
 cloudmich-a7968.web.app
@@ -2852,7 +2850,6 @@ connexgri.web.app
 connexion-document.firebaseapp.com
 connexion-document.web.app
 connexion-par-e-mail.weebly.com
-conseillet-bt.bolt.host
 consejo-superior-esic.weebly.com
 considerate-marketing-034963.framer.app
 consolation5.firebaseapp.com
@@ -2981,7 +2978,6 @@ creditopichincha-2026.lovable.app
 creditopichincha2026.lovable.app
 creditos-bancoamazonas.vercel.app
 creditos-para-crecer2026.lovable.app
-creditos-pichincha-miles--pichincmiles.replit.app
 creditpichincha2026.lovable.app
 crediunion1alaska.web.app
 creencerater.firebaseapp.com
@@ -4344,7 +4340,6 @@ gmx-kundenservice-website1.weebly.com
 gmxdrrseewa.weebly.com
 gmxfka.firebaseapp.com
 gmxfka.web.app
-gmxkza.weebly.com
 gmxswankmillsfhhgsgkl.weebly.com
 gmxunilimited.weebly.com
 gn0.fd8.mytemp.website
@@ -4623,7 +4618,6 @@ home-direta-pt.com
 home-pljsns.weebly.com
 honestanne300.myportfolio.com
 hongbozq.com
-hopeful-pare-3a8880.netlify.app
 horame.vercel.app
 hordejgdkhu.weebly.com
 hotels-cloudbeds.bolt.host
@@ -5336,7 +5330,6 @@ link3riversinfo.web.app
 linkbgbz.firebaseapp.com
 linkbgbz.web.app
 linkedin-verificatio-oknf.bolt.host
-linkedinloginserviceteamhelp.weebly.com
 links.info-correoargentino.com.ar
 links.lirs.net
 linkupaffix.pages.dev
@@ -5453,6 +5446,7 @@ logrcuorg.web.app
 logs-noted2.myportfolio.com
 lohtragenz-ch.com
 loja-cortador.vercel.app
+lojadomecanicoofertas.vercel.app
 lojamagazine.lovable.app
 lokalne-ogoszenie825492749.sbs
 lola-cardosi.mvt.so
@@ -5503,7 +5497,6 @@ lyaneso.web.app
 lyncdiscover.pb3.duckdns.org
 m-relai-be.bolt.host
 m.bisabancosbo.com
-m.nomurbus.vip
 m.tdesktop.telega.one
 m.v-binance.com.cn
 m0axqo.webwave.dev
@@ -7852,7 +7845,6 @@ setupmynorton.square.site
 seuchpedidos.vercel.app
 seucieoesres.firebaseapp.com
 seucieoesres.web.app
-sewreydfsyushi.weebly.com
 seznam10098765.weebly.com
 sfgreetingcardsfr.firebaseapp.com
 sfgreetingcardsfr.web.app
@@ -7863,7 +7855,6 @@ sfr.info
 sftu2zp1.paperform.co
 sftyactiveapp10065300in.start.page
 sftyactiveapp1008600in.start.page
-sg-activation.bolt.host
 sg-confirmation.bolt.host
 sg.test122275.test-account.com
 sg1932.craftum.io
@@ -7935,7 +7926,6 @@ simofi-der.web.app
 simpiliic-lg-clone-88474-7826f31e.vercel.app
 simplegrovepath.life
 simplyhomesupport.com
-simulations-administrator-given-technical.trycloudflare.com
 sinalizabr.com
 sinarmas-rent.com
 sistem-metta.start.page
@@ -8127,7 +8117,6 @@ sp12ct-kamdor-biz-fresik-harnel.pages.dev
 sp12ct-lavrek-biz-prandor-zelsok.pages.dev
 sp12ct-lordik-biz-prandel-hensor.pages.dev
 sp12ct-morsel-biz-kavren-holdik.pages.dev
-sp12ct-pramik-biz-zoldor-kersel.pages.dev
 sp12ct-vardor-biz-helsik-zamnor.pages.dev
 sp12ct-varsor-biz-kendik-zolmar.pages.dev
 sp159778.sitebeat.crazydomains.com
@@ -8913,6 +8902,7 @@ vainc-c4377.web.app
 vali0darl1nea.webcindario.com
 validar-acceso.freepage.cc
 validar3e.webcindario.com
+validatusbonosbhd.info
 valleymushrooms.co.nz
 valuable-input-048452.framer.app
 vamosplas.skin
